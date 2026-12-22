@@ -1,0 +1,30 @@
+.DS_Store
+.env
+*.log
+
+frontend/watchcore-fe/node_modules/
+frontend/watchcore-fe/dist/
+
+backend/watchCore-be/.gradle/
+backend/watchCore-be/build/
+backend/watchCore-be/data/
+backend/watchCore-be/agent/__pycache__/
+
+.env.*
+!.env.example
+!.env.docker.example
+.idea/
+*.iml
+
+# kişisel belgeler (CV, staj defteri) depoya girmez
+*.docx
+*.doc
+*.pdf
+.docx_qa*/
+
+# boş kök kilit dosyası; gerçek olan frontend/watchcore-fe içinde
+/package-lock.json
+
+# kullanılmayan büyük özgün dokular; uygulama src/assets/earth içindeki küçük .webp dosyalarını kullanır
+frontend/watchcore-fe/src/assets/earth-day.jpg
+frontend/watchcore-fe/src/assets/earth-night.jpg

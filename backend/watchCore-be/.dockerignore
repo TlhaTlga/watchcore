@@ -1,0 +1,8 @@
+.gradle
+build
+data
+.git
+.idea
+.DS_Store
+.env
+agent/__pycache__
