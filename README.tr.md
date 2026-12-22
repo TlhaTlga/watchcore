@@ -63,3 +63,7 @@ docker compose down
 
 `docker compose down -v` kalıcı verileri de sildiği için yalnızca bilinçli bir
 temiz kurulum gerektiğinde kullanılmalıdır.
+
+## Nasıl geliştirildi?
+
+Yapay zekâ desteğiyle geliştirildi. Yapay zekâyla yazılan commit'lerde `Co-Authored-By` satırı bulunur.

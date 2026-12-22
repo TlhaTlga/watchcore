@@ -80,6 +80,10 @@ cd frontend/watchcore-fe && npm run check      # lint, tests, build and bundle s
 - The scheduler runs once a minute and checks monitors one after another, so many slow sites would delay each other.
 - API messages and code comments are in Turkish.
 
+## How it was built
+
+Developed with AI assistance. Commits written with AI are marked with a `Co-Authored-By` line.
+
 ## Credits and license
 
 The code is licensed under MIT. Earth textures are by [Solar System Scope](https://www.solarsystemscope.com/textures/) (CC BY 4.0), see [ATTRIBUTION.md](frontend/watchcore-fe/src/assets/earth/ATTRIBUTION.md).
